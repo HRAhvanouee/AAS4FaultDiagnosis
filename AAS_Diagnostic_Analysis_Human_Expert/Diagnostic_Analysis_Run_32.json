@@ -3613,10 +3613,6 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Bypass_Valve"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
                         "value": "https://www.aut.ruhr-uni-bochum.de/AAS_FMU"
                       }
                     ]
@@ -3648,7 +3644,7 @@
                     "keys": [
                       {
                         "type": "GlobalReference",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/Asset_Injector_Nozzles"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Injector_Nozzles"
                       }
                     ]
                   },

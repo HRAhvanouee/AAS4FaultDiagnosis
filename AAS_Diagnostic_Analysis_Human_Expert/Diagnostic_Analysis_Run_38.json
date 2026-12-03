@@ -3675,7 +3675,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "Nominal High-End",
+                  "value": "Nominal High-End Performance",
                   "modelType": "Property"
                 },
                 {

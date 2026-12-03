@@ -3644,7 +3644,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "MinorOver-performance",
+                  "value": "Minor Over-performance",
                   "modelType": "Property"
                 },
                 {

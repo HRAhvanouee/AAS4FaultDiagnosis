@@ -3596,7 +3596,7 @@
             }
           ],
           "valueType": "xs:string",
-          "value": "The most probable root cause is that the Pressure Relief Valve (PRV) is Stuck Partially Open or has a low cracking",
+          "value": "The most probable root cause is that the Pressure Relief Valve (PRV) is Stuck Partially Open or has a low cracking pressure. Reasoning: The \u0022smoking gun\u0022 for this diagnosis is the Flow_PRV reading of \u002B13.8% in state s1 (idle). The PRV should only ever activate during a severe over-pressure event, never at idle. This indicates the valve is faulty and is leaking fuel out of the main circuit from the very beginning of the run. This single, continuous leak provides a perfect explanation for all other symptoms: the system is constantly losing pressure and flow, causing p_Combustion to be low, and forcing both Flow_Pump and Flow_Bypass to operate at a reduced level.",
           "modelType": "Property"
         },
         {

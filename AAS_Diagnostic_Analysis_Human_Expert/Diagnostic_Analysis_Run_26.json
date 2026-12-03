@@ -3688,7 +3688,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "SevereOver-performance",
+                  "value": "Severe Over-performance",
                   "modelType": "Property"
                 },
                 {
@@ -3708,10 +3708,6 @@
                   "value": {
                     "type": "ModelReference",
                     "keys": [
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Injector_Nozzles"
-                      },
                       {
                         "type": "AssetAdministrationShell",
                         "value": "https://www.aut.ruhr-uni-bochum.de/AAS_p_Combustion"
