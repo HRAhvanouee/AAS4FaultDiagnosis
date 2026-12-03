@@ -3622,7 +3622,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "Catastrophic Failure /Seizure",
+                  "value": "Catastrophic Failure / Seizure",
                   "modelType": "Property"
                 },
                 {
