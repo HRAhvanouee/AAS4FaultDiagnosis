@@ -3644,7 +3644,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Main_Gear_Pump"
                       }
                     ]
                   },
@@ -3706,10 +3706,6 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
                         "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Bypass"
                       }
                     ]
@@ -3741,7 +3737,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Bypass"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
                       }
                     ]
                   },

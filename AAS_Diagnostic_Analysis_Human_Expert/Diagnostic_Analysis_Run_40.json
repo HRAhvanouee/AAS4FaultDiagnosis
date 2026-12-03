@@ -3613,7 +3613,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Injector_Nozzles"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Channel_1"
                       }
                     ]
                   },
@@ -3737,11 +3737,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_FMU"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Injector_Nozzles"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
                       }
                     ]
                   },

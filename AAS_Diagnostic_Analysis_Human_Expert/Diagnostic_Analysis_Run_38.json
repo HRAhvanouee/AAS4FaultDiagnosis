@@ -3608,6 +3608,15 @@
               "value": [
                 {
                   "idShort": "AffectedPart",
+                  "value": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "AssetAdministrationShell",
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
+                      }
+                    ]
+                  },
                   "modelType": "ReferenceElement"
                 },
                 {

@@ -3613,15 +3613,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Bypass"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Main_Gear_Pump"
                       }
                     ]
                   },
@@ -3652,11 +3644,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Bypass"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Tank_Reservoir"
                       }
                     ]
                   },
@@ -3749,15 +3737,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_p_FMU"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
                         "value": "https://www.aut.ruhr-uni-bochum.de/AAS_FMU"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
                       }
                     ]
                   },

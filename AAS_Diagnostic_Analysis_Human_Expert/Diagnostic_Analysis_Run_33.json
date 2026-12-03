@@ -3608,6 +3608,15 @@
               "value": [
                 {
                   "idShort": "AffectedPart",
+                  "value": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "AssetAdministrationShell",
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
+                      }
+                    ]
+                  },
                   "modelType": "ReferenceElement"
                 },
                 {
@@ -3635,7 +3644,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Main_Gear_Pump"
                       }
                     ]
                   },
@@ -3666,15 +3675,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Bypass"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_p_Combustion"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
                       }
                     ]
                   },

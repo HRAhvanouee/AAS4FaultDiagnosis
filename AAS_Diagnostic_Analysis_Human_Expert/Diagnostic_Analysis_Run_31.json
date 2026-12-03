@@ -3706,7 +3706,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Main_Gear_Pump"
                       }
                     ]
                   },
@@ -3737,7 +3737,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Antriebssystem"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_MainFuelPumpSystem"
                       }
                     ]
                   },
