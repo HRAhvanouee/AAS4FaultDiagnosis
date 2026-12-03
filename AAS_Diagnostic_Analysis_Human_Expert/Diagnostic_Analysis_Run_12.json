@@ -3622,7 +3622,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "Severe Blockage /Clogging",
+                  "value": "Severe Blockage / Clogging",
                   "modelType": "Property"
                 },
                 {
@@ -3706,11 +3706,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Pump"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Bypass"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Engine1"
                       }
                     ]
                   },

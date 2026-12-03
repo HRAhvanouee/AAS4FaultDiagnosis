@@ -3657,7 +3657,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "SignificantOver-performance",
+                  "value": "Significant Over-performance",
                   "modelType": "Property"
                 },
                 {
@@ -3741,7 +3741,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_PRV"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_PRV"
                       }
                     ]
                   },

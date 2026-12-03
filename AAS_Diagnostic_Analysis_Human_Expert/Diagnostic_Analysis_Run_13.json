@@ -3622,7 +3622,7 @@
                 {
                   "idShort": "FaultType",
                   "valueType": "xs:string",
-                  "value": "Severe Blockage /Clogging",
+                  "value": "Severe Blockage / Clogging",
                   "modelType": "Property"
                 },
                 {
@@ -3675,11 +3675,7 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_FMU"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Antriebssystem"
+                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Flow_Engine1"
                       }
                     ]
                   },
@@ -3768,7 +3764,7 @@
                 {
                   "idShort": "Description",
                   "valueType": "xs:string",
-                  "value": "This is the likely underlying cause of the blockage (a piece of debris). The main diagnostic challenge is pinpointing the location of this blockage, which is clearly in the Engine 1 fuel path.",
+                  "value": "The most probable root cause is a Severe Blockage in the fuel path to Engine 1, located either at the Injector Nozzle 1 or within the corresponding FMU channel. Reasoning: The evidence for a severe blockage in the Engine 1 line is definitive. The signal for Flow_Engine1 drops to zero, while the other three engine signals remain stable or even increase slightly, indicating a highly localized fault. The system\u0027s attempt to compensate by increasing flow to the other engines is strong evidence that this is a real physical event, not just a sensor failure. The negative pressure and bypass flow readings are likely complex secondary effects of this primary blockage. The fault is clearly isolated to the individual fuel path for Engine 1.",
                   "modelType": "Property"
                 }
               ],
