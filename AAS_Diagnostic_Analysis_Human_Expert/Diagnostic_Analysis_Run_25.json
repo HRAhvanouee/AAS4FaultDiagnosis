@@ -3675,10 +3675,6 @@
                     "keys": [
                       {
                         "type": "AssetAdministrationShell",
-                        "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Shut_Off_Valve"
-                      },
-                      {
-                        "type": "AssetAdministrationShell",
                         "value": "https://www.aut.ruhr-uni-bochum.de/AAS_Bypass_Valve"
                       }
                     ]

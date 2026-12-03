@@ -3596,7 +3596,7 @@
             }
           ],
           "valueType": "xs:string",
-          "value": "The most probable root cause is a Catastrophic Failure of the Main Fuel Pump or a Complete Blockage of the Fuel",
+          "value": "The most probable root cause is a Catastrophic Failure of the Main Fuel Pump or a Complete Blockage of the Fuel Inlet Line. Reasoning: The evidence points unequivocally to a single, catastrophic failure at the very beginning of the fuel delivery process. The system is completely starved of fuel. The massive, simultaneous drop across every flow and pressure sensor can only be explained by the pump ceasing to deliver fuel. This could be because the pump itself has broken (Flow_Pump at -49.9%) or because it is receiving no fuel from the tank due to a total blockage. The data for this run represents a complete and unrecoverable failure of the fuel system\u0027s ability to generate flow.",
           "modelType": "Property"
         },
         {
